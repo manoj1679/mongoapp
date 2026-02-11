@@ -1,0 +1,18 @@
+{
+  "name": "mongoapp",
+  "version": "1.0.0",
+  "dependencies": {
+    "@sap/cds": "^9",
+    "@sap/cds-odata-v2-adapter-proxy": "^1.9.21",
+    "cli-spinners": "^2.9.2",
+    "dotenv": "^17.2.4",
+    "mongodb": "^7.1.0"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2"
+  },
+  "scripts": {
+    "start": "cds-serve"
+  },
+  "private": true
+}

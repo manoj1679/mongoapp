@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+.npm
+
+# CAP generated files
+gen/
+dist/
+
+# Environment & secrets
+.env
+.env.*
+*.env
+
+# MongoDB connection strings - never commit these!
+default-env.json
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# SAP specific
+.cdsrc-private.json
+*.db
+*.sqlite
+
+# Build outputs
+*.tgz
+*.zip
